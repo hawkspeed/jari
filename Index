@@ -1,5 +1,10 @@
+<!DOCTYPE html>
 <html>
+<head>
+  <title>My Prototype</title>
+</head>
 <body>
-<h1> This is checking for GH </h1>
+  <h1>Hello Netlify!</h1>
+  <p>My first deployed app.</p>
 </body>
 </html>
